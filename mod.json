@@ -1,0 +1,11 @@
+{
+  "geode": ">=4.0.0",
+  "gd": {
+    "android": "2.2074"
+  },
+  "version": "v1.0.0",
+  "id": "kylegalangera831-crypto.xenlive",
+  "name": "XenLive",
+  "developer": "kylegalangera831-crypto",
+  "description": "Live collaboration for Geometry Dash"
+}
