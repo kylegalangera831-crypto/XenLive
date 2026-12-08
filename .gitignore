@@ -1,0 +1,4 @@
+build/
+.vscode/
+*.geode
+node_modules/
